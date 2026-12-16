@@ -1,3 +1,5 @@
+# Рослякова Мария БИ252
+
 import pandas as pd
 
 df = pd.read_csv('dirty_customers.csv')
