@@ -29,9 +29,8 @@ df['full_name'] = df['full_name'].str.strip().str.title()
 
 df['account_status'] = df['account_status'].str.strip().str.lower()
 
-print(df['country'].value_counts(dropna=False))
+print(df['country'].value_counts())
 df["country"] = df["country"].str.strip().str.lower()
-
 df["country"] = df["country"].replace({
     "uk": "united kingdom",
     "usa": "united states",
@@ -49,7 +48,7 @@ print(df['customer_id'].duplicated().sum())
 df = df.drop(columns=['unused_flag'])
 
 
-print(df[['age', 'order_amount', 'email', 'notes', 'full_name', 'account_status']].head(20).to_string(index=False))
+print(df[['age', 'order_amount', 'email', 'notes', 'full_name', 'account_status']].head(20))
 
 df.info()
 print(df.isna().sum())
